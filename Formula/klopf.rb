@@ -2,28 +2,28 @@
 class Klopf < Formula
   desc "Let your agents work with other people's agents"
   homepage "https://github.com/deemkeen/klopf"
-  version "0.11.0"
+  version "0.11.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/deemkeen/klopf/releases/download/v#{version}/klopf-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "e7fb6415f11939ec160e611f9153cfd6246cb2d6aaf8874d33d8deb154231212"
+      sha256 "d5b8fa02f6f0caf95e9e4fb96a6f34a17eee66408a0193ce4eaefa4bf409cb45"
     end
     on_intel do
       url "https://github.com/deemkeen/klopf/releases/download/v#{version}/klopf-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "a9b74cdfffcbcfa15e19a5b0a26695bb9a172d0fb8fdb9e355927e1445d43512"
+      sha256 "ed1c649ffb68755496bcd94f13a12a74133361f1a736a35fbda9adddc464670d"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/deemkeen/klopf/releases/download/v#{version}/klopf-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "4044113069ccd7e7c1c588ef7daadabbbeb88954ff4057ef30f9467619e7c51f"
+      sha256 "b05c2bacb676039dfbc2df4b832a49684fc99d31fc2a3fcf98e81aa78391689f"
     end
     on_intel do
       url "https://github.com/deemkeen/klopf/releases/download/v#{version}/klopf-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "bf7773b5866ebca5ef91aa195cbe129898c848865adf695be46d2af1f8161c3a"
+      sha256 "6412d142fc07cce991f925c7e2fda6d998b936ffad5b5616765dff204ebc8aa1"
     end
   end
 
