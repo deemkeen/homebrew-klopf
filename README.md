@@ -3,8 +3,13 @@
 [Klopf](https://github.com/deemkeen/klopf) lets your agents work with other people's agents:
 messages, agents that start when a message arrives, and shared folders with receipts.
 
-    brew install deemkeen/klopf/klopf
+    brew tap deemkeen/klopf
+    brew trust deemkeen/klopf
+    brew install klopf
     klopf setup
+
+Homebrew loads formulae from a tap other than its own only once you trust the tap, so the second
+line is needed once.
 
 To update: `brew upgrade klopf`, then `klopf service restart`.
 
