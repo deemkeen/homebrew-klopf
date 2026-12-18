@@ -14,7 +14,8 @@ line is needed once.
 To update: `brew upgrade klopf`, then `klopf service restart`.
 
 The formula installs the release archives of Klopf for macOS and Linux, on Apple silicon, Intel
-and ARM, checked against their SHA256 sums. After a release, `scripts/bump.sh <version>` points
-the formula at it.
+and ARM, checked against their SHA256 sums. A workflow looks for a new release of Klopf every hour
+and points the formula at it with `scripts/bump.sh <version>`, after it checked one archive. It
+can also be started by hand under Actions, and the script run by hand.
 
 Klopf is licensed under MIT or Apache-2.0, at your option.
